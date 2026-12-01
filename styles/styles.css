@@ -1,4 +1,9 @@
 /* BYU Idaho step guide to style an html file */
+:root {
+    --image-hight-to-auto: auto;
+    --centered-text-alignment: center;
+}
+
 main {
     max-width: 840px;
 }
@@ -11,17 +16,17 @@ aside {
     padding: 1rem;
     background-color: #eee;
     color: #333;
-    text-align: center;
+    text-align: var(--centered-text-alignment);
 }
 
 aside img {
     width: 200px;
-    height: auto;
+    height: var(--image-hight-to-auto);
 }
 
 main img {
     width: 150px;
-    height: auto;
+    height: var(--image-hight-to-auto);
 }
 
 p {
@@ -31,5 +36,5 @@ p {
 footer {
     margin-top: 15px;
     border-top: 1px solid #000;
-    text-align: center;
+    text-align: var(--centered-text-alignment);
 }
