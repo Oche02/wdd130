@@ -1,8 +1,8 @@
 /* BYU Idaho step guide to style an html file */
-/* :root {
+:root {
     --image-hight-to-auto: auto;
     --centered-text-alignment: center;
-} */
+}
 
 * {
     margin: 0;
@@ -16,9 +16,7 @@ main {
 
 aside class {
     width: 20rem;
-    text-align:
-        /*var(--centered-text-alignment)*/
-        center;
+    text-align: var(--centered-text-alignment);
 }
 
 aside img {
