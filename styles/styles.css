@@ -1,8 +1,8 @@
 /* BYU Idaho step guide to style an html file */
-:root {
+/* :root {
     --image-hight-to-auto: auto;
     --centered-text-alignment: center;
-}
+} */
 
 * {
     margin: 0;
@@ -16,15 +16,19 @@ main {
 
 aside class {
     width: 20rem;
-    text-align: var(--centered-text-alignment);
+    text-align:
+        /*var(--centered-text-alignment)*/
+        center;
 }
 
 aside img {
+    position: absolute;
     width: 200px;
     height: var(--image-hight-to-auto);
 }
 
 main img {
+    float: right;
     width: 150px;
     height: var(--image-hight-to-auto);
 }
@@ -47,4 +51,10 @@ footer {
     padding: 1rem;
     background-color: #ddd;
     color: #000;
+}
+
+aside h2 {
+    position: absolute;
+    top: 47px;
+    left: 150px;
 }
