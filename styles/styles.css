@@ -4,18 +4,18 @@
     --centered-text-alignment: center;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 main {
     max-width: 840px;
 }
 
-aside {
+aside class {
     width: 20rem;
-    margin: 1rem;
-    border: 1px solid rgb(0 0 0 / 0.2);
-    /* 1️⃣ */
-    padding: 1rem;
-    background-color: #eee;
-    color: #333;
     text-align: var(--centered-text-alignment);
 }
 
@@ -37,4 +37,14 @@ footer {
     margin-top: 15px;
     border-top: 1px solid #000;
     text-align: var(--centered-text-alignment);
+}
+
+/* Class Selectors */
+
+.box {
+    margin: 1rem;
+    border: 1px solid rgb(0 0 0 / 10%);
+    padding: 1rem;
+    background-color: #ddd;
+    color: #000;
 }
