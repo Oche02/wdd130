@@ -10,33 +10,70 @@
     box-sizing: border-box;
 }
 
+body {
+    font-size: 16px;
+    padding: Roboto, Arial, sans-serif;
+}
+
+nav {
+    background-color: steelblue;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    padding: 10px;
+    display: block;
+}
+
+h1 {
+    color: steelblue;
+    padding: 3rem;
+}
+
 main {
     max-width: 840px;
 }
 
-aside class {
+main img {
+    width: 150px;
+    height: var(--image-hight-to-auto);
+    border: 1px solid steelblue;
+    padding: 2px;
+    box-shadow: 0 0 30px gray;
+    float: right;
+    margin: 0 0 1rem 1rem;
+}
+
+aside {
     width: 20rem;
     text-align: var(--centered-text-alignment);
+    margin: 0;
+    border: 1px solid rgb(0 0 0 / 10%);
+    padding: 1rem;
+    background-color: #ddd;
+    color: #000;
+    position: relative;
+}
+
+aside h2 {
+    position: absolute;
+    top: 70px;
+    left: 120px;
 }
 
 aside img {
-    position: absolute;
     width: 200px;
-    height: var(--image-hight-to-auto);
-}
-
-main img {
-    float: right;
-    width: 150px;
     height: var(--image-hight-to-auto);
 }
 
 p {
     padding: 0px;
+    margin: 1rem;
 }
 
 footer {
-    margin-top: 15px;
+    margin-top: 1em;
     border-top: 1px solid #000;
     text-align: var(--centered-text-alignment);
 }
@@ -51,17 +88,16 @@ footer {
     color: #000;
 }
 
-aside h2 {
-    position: absolute;
-    top: 47px;
-    left: 150px;
+.indent {
+    padding-left: 2rem;
 }
 
-aside {
-    width: 0;
+/* delete this after week02 is graded */
+/* aside {
+    width: 20rem;
     margin: 0;
     border: 1px solid rgb(0 0 0 / 10%);
     padding: 1rem;
     background-color: #ddd;
     color: #000;
-}
+} */
