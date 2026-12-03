@@ -73,7 +73,7 @@ h1 {
     /* white text - make sure there is enough contract with the background-color */
 }
 
-article {
+.hero article {
     position: absolute;
     top: 7rem;
     opacity: 0.7;
