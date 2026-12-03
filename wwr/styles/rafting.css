@@ -1,5 +1,5 @@
 :root {
-    --primary-color: rgb(9, 128, 179);
+    --primary-color: #fff;
     /* tick skyblue */
     /* --secondary-color: #f4a261; */
     /* warm sand */
@@ -18,7 +18,7 @@
 }
 
 header {
-    background-color: var(--primary-color);
+    background-color: var(--accent1-color);
     color: var(--accent2-color);
 }
 
@@ -38,6 +38,8 @@ h1,
 h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
+    text-align: center;
+    background-color: var(--accent1-color);
 }
 
 nav,
@@ -64,7 +66,7 @@ article {
 
 h1 {
     position: absolute;
-    top: 20px;
+    top: 5px;
     width: 100%;
     padding: 16px;
     opacity: 0.7;
@@ -75,13 +77,15 @@ h1 {
 
 .hero article {
     position: absolute;
-    top: 7rem;
+    top: 15rem;
     opacity: 0.7;
     background-color: var(--accent1-color);
     color: #fff;
+    margin: auto;
 }
 
 .hero article img {
     float: right;
     width: 250px;
+    padding: 16px;
 }
