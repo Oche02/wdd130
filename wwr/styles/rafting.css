@@ -1,7 +1,7 @@
 :root {
     --primary-color: #fff;
     /* tick skyblue */
-    /* --secondary-color: #f4a261; */
+    --secondary-color: burlywood;
     /* warm sand */
     --accent1-color: #264653;
     /* dark slate blue */
@@ -88,4 +88,10 @@ h1 {
     float: right;
     width: 250px;
     padding: 16px;
+}
+
+footer {
+    color: #fff;
+    background-color: var(--secondary-color);
+    text-align: center;
 }
