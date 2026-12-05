@@ -126,7 +126,6 @@ nav {
 header nav ul {
     display: flex;
     justify-content: space-evenly;
-    justify-content: space-between;
     list-style: none;
     gap: 50px;
 }
