@@ -1,12 +1,12 @@
 :root {
-    --primary-color: #fff;
-    /* tick skyblue */
-    --secondary-color: burlywood;
-    /* warm sand */
+    --primary-color: #F5F2E8;
+    /* soft ivory */
+    --secondary-color: #315C48;
+    /* forest green */
     --accent1-color: #264653;
-    /* dark slate blue */
-    --accent2-color: #e9c46a;
-    /* light golden yellow */
+    /* deep river blue-green */
+    --accent2-color: #E2A93B;
+    /* warm sunlight */
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -22,7 +22,7 @@ header {
     color: var(--accent2-color);
     margin: 1rem auto;
     display: grid;
-    grid-template-columns: 120px 1fr 1fr;
+    grid-template-columns: 200px 1fr;
     align-items: center;
     border-bottom: 1px solid #ccc;
     max-width: 1000px;
@@ -106,4 +106,41 @@ footer {
 nav {
     display: flex;
     justify-content: space-evenly;
+}
+
+.adventure-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 1rem;
+}
+
+.adventure-gallery h2 {
+    grid-column: 1 / -1;
+}
+
+.adventure-gallery img {
+    max-width: 100%;
+    height: auto;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    justify-content: space-between;
+    list-style: none;
+    gap: 50px;
+}
+
+header nav a {
+    display: block;
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--secondary-color);
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+figure img {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 1fr;
 }
