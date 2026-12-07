@@ -29,24 +29,64 @@
             <h3>+234 903 2051 704</h3>
             <h3>augustineoche02@gmail.com</h3>
         </nav>
-        <nav>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d12097.589607708114!2d4.077531826505457!3d7.503053305107216!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sng!4v1796600631847!5m2!1sen!2sng" width="350" height="350" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </nav>
+        <section class="contact-layout">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d12097.589607708114!2d4.077531826505457!3d7.503053305107216!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sng!4v1796600631847!5m2!1sen!2sng" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <form>
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <div class="form-item label-narrow">
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                    <div class="form-item label-narrow">
+                        <label for="useremail">Email:</label>
+                        <input type="email" id="useremail" name="useremail" required>
+                    </div>
+                    <div class="purpose-row">
+                        <h4>Message Purpose</h4>
+                        <div class="radio-options">
+                            <label>
+                                <input type="radio" name="choice" value="option1">
+                                General Inquiry
+                            </label>
+                            <label>
+                                <input type="radio" name="choice" value="option2">
+                                Reservation Question
+                            </label>
+                            <label>
+                                <input type="radio" name="choice" value="option3">
+                                Website Suggestion
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-item label-narrow">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <div class="form-item label-wide">
+                        <label for="news">Please subscribe me to the monthly newsletter</label>
+                        <input type="checkbox" id="news" name="news">
+                    </div>
+
+                    <button type="submit">Submit Poll</button>
+                </fieldset>
+            </form>
+        </section>
 
         <section class="adventure-gallery">
             <h2>We Are Here to Serve You</h2>
             <figure>
-                <img src="images/employer1.png" alt="view of the river" width="150">
+                <img src="images/employer1.png" alt="profile1" width="150">
                 <figcaption>Assistant Manager</figcaption>
             </figure>
 
             <figure>
-                <img src="images/employer2.png" alt="Co" width="150">
+                <img src="images/employer2.png" alt="profile2" width="150">
                 <figcaption>Consultant</figcaption>
             </figure>
 
             <figure>
-                <img src="images/employer3.png" alt="People rafting on a river" width="150">
+                <img src="images/employer3.png" alt="profile3" width="150">
                 <figcaption>Manager</figcaption>
             </figure>
         </section>
