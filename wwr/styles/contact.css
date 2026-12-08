@@ -19,22 +19,25 @@ header {
     padding: 1rem 2rem;
 }
 
+/* Keep the header logo properly sized */
 header img {
-    width: 110px;
+    width: 150px;
     height: auto;
 }
 
+/* Main content */
 header,
 main {
     width: 840px;
     margin: 0 auto;
 }
 
+/* Navigation */
 header nav ul {
     display: flex;
-    justify-content: center;
+    justify-content: start;
     list-style: none;
-    gap: 0;
+    gap: 1rem;
 }
 
 header nav a {
@@ -45,12 +48,14 @@ header nav a {
     text-decoration: none;
 }
 
+/* Contact information */
 main > nav {
     text-align: center;
     padding: 1rem;
     line-height: 1.4;
 }
 
+/* Contact section: Map and form */
 .contact-layout {
     display: grid;
     grid-template-columns: 350px 1fr;
@@ -63,7 +68,7 @@ main > nav {
 /* Map */
 iframe {
     width: 100%;
-    height: 310px;
+    height: 387px;
     border: none;
 }
 
@@ -93,6 +98,7 @@ legend {
     display: none;
 }
 
+/* Form items */
 .form-item {
     display: grid;
     align-items: center;
@@ -127,6 +133,7 @@ textarea {
     width: 100%;
 }
 
+/* Radio buttons */
 .purpose-row {
     display: grid;
     grid-template-columns: 75px 1fr;
@@ -149,17 +156,20 @@ textarea {
     width: auto;
 }
 
+/* Message textarea */
 .form-item textarea {
     grid-column: 1 / -1;
     width: 100%;
     height: 60px;
 }
 
+/* Newsletter checkbox */
 input[type="checkbox"] {
     width: 16px;
     height: 16px;
 }
 
+/* Button */
 button {
     margin: 0.25rem 0;
     background-color: var(--accent1-color);
@@ -171,6 +181,7 @@ button {
     cursor: pointer;
 }
 
+/* Employee gallery */
 .adventure-gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -198,6 +209,7 @@ button {
     display: block;
 }
 
+/* Footer */
 footer {
     display: flex;
     justify-content: space-around;
@@ -224,4 +236,10 @@ footer .socialmedia img {
     width: 40px;
     height: 40px;
     object-fit: contain;
+}
+
+.contact-info {
+    text-align: center;
+    padding: 1rem;
+    line-height: 1.4;
 }
