@@ -25,7 +25,7 @@ header {
     grid-template-columns: 200px 1fr;
     align-items: center;
     border-bottom: 1px solid #ccc;
-    max-width: 1000px;
+    max-width: 1400px;
 
 }
 
@@ -37,7 +37,8 @@ body {
 header,
 main,
 footer {
-    width: 840px;
+    width: calc(100% - 2rem);
+    max-width: 1400px;
     margin: 0 auto;
 }
 
@@ -112,6 +113,123 @@ article {
     color: var(--accent1-color);
     font-weight: bold;
     text-decoration: none;
+}
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.purpose-grid h2 {
+    grid-column: 1 / -1;
+}
+
+.purpose-card {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--primary-color);
+}
+
+.purpose-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.purpose-card div {
+    padding: 1rem;
+}
+
+.purpose-card h3 {
+    color: var(--accent1-color);
+    font-family: var(--heading-font);
+    text-align: center;
+}
+
+.trips-intro {
+    text-align: center;
+}
+
+.trips-contact-cta {
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.trips-grid h2 {
+    grid-column: 1 / -1;
+}
+
+.trip-card {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--primary-color);
+}
+
+.trip-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.trip-card div {
+    padding: 1rem;
+}
+
+.trip-card h3 {
+    color: var(--accent1-color);
+    font-family: var(--heading-font);
+    text-align: center;
+}
+
+.trip-card ul {
+    margin: 1rem 2rem;
+}
+
+.newsletter-signup {
+    max-width: 700px;
+    margin: 1rem auto;
+    padding: 1.5rem;
+    border: 2px solid var(--secondary-color);
+    text-align: center;
+}
+
+.newsletter-signup form {
+    display: grid;
+    gap: 0.5rem;
+    max-width: 30rem;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.newsletter-signup input {
+    width: 100%;
+    padding: 0.6rem;
+    font: inherit;
+}
+
+.newsletter-signup button {
+    margin-top: 0.5rem;
+    padding: 0.7rem;
+    border: 0;
+    background-color: var(--accent1-color);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
 }
 
 footer {
@@ -299,29 +417,4 @@ header nav a {
     height: 100px;
     object-fit: cover;
     display: block;
-}
-
-.contact-footer {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    width: 100%;
-    max-width: 1000px;
-    margin: 1rem auto 0;
-    padding: 1rem;
-}
-
-.contact-footer p {
-    display: block;
-}
-
-.contact-footer .socialmedia {
-    display: flex;
-    gap: 0.5rem;
-}
-
-.contact-footer .socialmedia img {
-    width: 40px;
-    height: 40px;
-    object-fit: contain;
 }
