@@ -1,10 +1,25 @@
 :root {
     --primary-color: #F5F2E8;
+    /* soft ivory */
     --secondary-color: #315C48;
+    /* forest green */
     --accent1-color: #264653;
+    /* deep river blue-green */
     --accent2-color: #E2A93B;
+    /* warm sunlight */
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-color);
 }
 
 header {
@@ -16,13 +31,7 @@ header {
     align-items: center;
     border-bottom: 1px solid #ccc;
     max-width: 1000px;
-    padding: 1rem 2rem;
-}
 
-/* Keep the header logo properly sized */
-header img {
-    width: 150px;
-    height: auto;
 }
 
 /* Main content */
@@ -32,12 +41,20 @@ main {
     margin: 0 auto;
 }
 
+h1,
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    text-align: center;
+    background-color: var(--accent1-color);
+}
+
 /* Navigation */
 header nav ul {
     display: flex;
     justify-content: start;
     list-style: none;
-    gap: 1rem;
+    gap: 3rem;
 }
 
 header nav a {
@@ -242,4 +259,9 @@ footer .socialmedia img {
     text-align: center;
     padding: 1rem;
     line-height: 1.4;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
 }
